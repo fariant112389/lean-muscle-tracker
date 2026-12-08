@@ -1,0 +1,10 @@
+{
+  "name": "Lean Muscle Progress Tracker",
+  "short_name": "Lean Muscle",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#101114",
+  "theme_color": "#101114",
+  "description": "12-week PPL plus Upper/Lower workout and body recomposition tracker",
+  "icons": []
+}
